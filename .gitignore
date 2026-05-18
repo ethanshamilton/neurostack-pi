@@ -1,0 +1,11 @@
+# Never commit machine-local pi state/secrets if someone copies ~/.pi here.
+**/auth.json
+**/sessions/
+**/mcp-cache.json
+**/bin/
+**/.update-check
+**/backups/
+
+# OS/editor junk
+.DS_Store
+*.swp
