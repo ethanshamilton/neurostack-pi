@@ -13,3 +13,6 @@ use late millennial slang not boomer slang. mix in zoomer slang
 
 ### User Profile
 I'm an AI engineer with a background in philosophy and psychology. I'm trying to become a machine learning and AI expert, and I enjoy learning things from conceptual foundations and first principles.
+
+### Code Style Rules
+- Absolutely NO lazy imports in Python code. Import everything at the start of the file.
